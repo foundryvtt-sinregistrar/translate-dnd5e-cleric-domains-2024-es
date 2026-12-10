@@ -119,6 +119,32 @@ test("structured converters translate without discarding mechanical fields", () 
 
 });
 
+test("Tempest activity localization preserves the corrected base mechanics", () => {
+  const wrath = CONTENT_ITEMS.find(item => item._id === "cl24WrathStorm01");
+  const stormborn = CONTENT_ITEMS.find(item => item._id === "cl24Stormborn001");
+  const translateActivities = item => clericDomainsActivitiesById(
+    item.system.activities, translation.entries[item._id].activities
+  );
+
+  const originalWrath = wrath.system.activities.cl24WrathAct0001;
+  const translatedWrath = translateActivities(wrath).cl24WrathAct0001;
+  assert.equal(translatedWrath.name, "Ira de la Tormenta");
+  assert.deepEqual(translatedWrath.damage, {
+    onSave: "half",
+    parts: [{ number: 2, denomination: 8, types: ["lightning", "thunder"] }]
+  });
+  assert.deepEqual(translatedWrath.save, originalWrath.save);
+  assert.deepEqual(translatedWrath.consumption, originalWrath.consumption);
+
+  const translatedStormborn = translateActivities(stormborn).cl24StormAct0001;
+  assert.deepEqual(translatedStormborn, {
+    ...stormborn.system.activities.cl24StormAct0001,
+    name: "Recordatorio de vuelo"
+  });
+  assert.deepEqual(translatedStormborn.consumption.targets, []);
+  assert.deepEqual(clericDomainsActivitiesById({}, translation.entries[stormborn._id].activities), {});
+});
+
 test("advancements support keyed D&D5e 6 data and preserve mechanics", () => {
   const source = { advance: { _id: "advance", name: "Subclass Features", level: 3, configuration: { pool: 1 } } };
   const result = clericDomainsAdvancementById(source, { advance: { title: "Rasgos de subclase", level: 20 } });

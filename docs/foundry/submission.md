@@ -8,6 +8,7 @@
 - **Package URL:** `https://github.com/foundryvtt-sinregistrar/translate-dnd5e-cleric-domains-2024-es`
 - **Manifest URL:** `https://github.com/foundryvtt-sinregistrar/translate-dnd5e-cleric-domains-2024-es/releases/latest/download/module.json`
 - **Package Tags:** Translation and Localization
+- **Verified compatibility for 1.14.3:** Foundry VTT 14.371, D&D5e 6.1.2, Cleric Domains 1.14.2, Babele 2.9.1, and Player’s Handbook 2024 3.0.0
 
 ## Short summary
 

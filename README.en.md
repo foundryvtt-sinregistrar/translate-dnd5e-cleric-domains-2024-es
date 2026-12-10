@@ -6,7 +6,7 @@
   <img src="docs/foundry/assets/banner-cleric-domains.webp" alt="D&D5e Cleric Domains: Spanish Translation">
 </p>
 
-![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.370-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.1-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
+![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.371-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.2-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
 
 ![Foundry VTT](https://img.shields.io/badge/Foundry_VTT-14.367%2B-green)
 ![dnd5e](https://img.shields.io/badge/dnd5e-6.0.3%2B-blue)
@@ -17,14 +17,14 @@ Babele translation for **D&D 2024 — Cleric Domains**. It translates the three 
 
 ## Status
 
-Compatible with Foundry VTT 14.367 or newer, dnd5e 6.0.3 or newer, Babele 2.9.1 or newer, and base module version 1.14.0 or newer.
+Version **1.14.3** was verified with Foundry VTT **14.371**, D&D5e **6.1.2**, Cleric Domains **1.14.2**, Babele **2.9.1**, and Player’s Handbook 2024 **3.0.0**.
 
 ## Requirements
 
 - Foundry VTT 14.367 or newer.
 - The dnd5e system 6.0.3 or newer.
-- `dnd5e-2024-cleric-domains` 1.14.0 or newer.
-- The official PHB 2024 module.
+- `dnd5e-2024-cleric-domains` 0.0.2 or newer. Use 1.14.2 for the Tempest fixes.
+- The official PHB 2024 module, version 2.2.0 or newer.
 - Babele 2.9.1 or newer.
 
 ## Installation
@@ -38,6 +38,8 @@ https://github.com/foundryvtt-sinregistrar/translate-dnd5e-cleric-domains-2024-e
 ## Activation and use
 
 Enable this translation, the base module, Babele, PHB 2024, and dnd5e. Select Spanish as Foundry's language and reload the world. Imported copies do not synchronize automatically.
+
+In the Tempest Domain, **Recordatorio de vuelo** is the Stormborn activity. Wrath of the Storm retains the choice of lightning or thunder and half damage on a successful save.
 
 ## Updating
 

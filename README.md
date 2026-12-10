@@ -6,7 +6,7 @@
   <img src="docs/foundry/assets/banner-cleric-domains.webp" alt="D&D5e Cleric Domains: traducción al español">
 </p>
 
-![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.370-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.1-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
+![Foundry minimum](https://img.shields.io/badge/Foundry_min-14.367%2B-green) ![Foundry verified](https://img.shields.io/badge/Foundry_verified-14.371-blue) ![dnd5e minimum](https://img.shields.io/badge/dnd5e_min-6.0.3%2B-blue) ![dnd5e verified](https://img.shields.io/badge/dnd5e_verified-6.1.2-blue) ![Babele minimum](https://img.shields.io/badge/Babele_min-2.9.1%2B-orange) ![PHB 2024 required](https://img.shields.io/badge/PHB_2024-required-orange)
 
 ![Foundry VTT](https://img.shields.io/badge/Foundry_VTT-14.367%2B-green)
 ![dnd5e](https://img.shields.io/badge/dnd5e-6.0.3%2B-blue)
@@ -17,14 +17,14 @@ Traducción mediante Babele para **D&D 2024 — Cleric Domains**. Traduce por id
 
 ## Estado
 
-Compatible con Foundry VTT 14.367 o posterior, dnd5e 6.0.3 o posterior, Babele 2.9.1 o posterior y la versión 1.14.0 o posterior del módulo base.
+La versión **1.14.3** se verificó con Foundry VTT **14.371**, D&D5e **6.1.2**, Cleric Domains **1.14.2**, Babele **2.9.1** y Player’s Handbook 2024 **3.0.0**.
 
 ## Requisitos
 
 - Foundry VTT 14.367 o posterior.
 - El sistema dnd5e 6.0.3 o posterior.
-- `dnd5e-2024-cleric-domains` 1.14.0 o posterior.
-- El módulo oficial PHB 2024.
+- `dnd5e-2024-cleric-domains` 0.0.2 o posterior. Usa 1.14.2 para las correcciones de Tempestad.
+- El módulo oficial PHB 2024, versión 2.2.0 o posterior.
 - Babele 2.9.1 o posterior.
 
 ## Instalación
@@ -38,6 +38,8 @@ https://github.com/foundryvtt-sinregistrar/translate-dnd5e-cleric-domains-2024-e
 ## Activación y uso
 
 Activa esta traducción, el módulo base, Babele, el PHB 2024 y dnd5e. Selecciona español como idioma de Foundry y recarga el mundo. Las copias importadas no se sincronizan automáticamente.
+
+En el Dominio de la Tempestad, **Recordatorio de vuelo** es la actividad de Nacido de la Tormenta. Ira de la Tormenta conserva la elección de relámpago o trueno y el medio daño al superar la salvación.
 
 ## Actualización
 
